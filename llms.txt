@@ -1,6 +1,6 @@
 # Flutter Foundation
 
-> Minimal Flutter starter template for production apps. Each feature is a folder you can copy. Two third-party packages (http, shared_preferences), six platforms.
+> Minimal Flutter starter template for production apps. Each feature is a folder you can copy. Three official packages (http, shared_preferences, url_launcher), six platforms.
 
 ## When to use
 
@@ -10,7 +10,7 @@ Not for: Firebase, push notifications, maps or deep links (recipes only, see doc
 ## Facts
 
 - Platforms: Android, iOS, web, macOS, Windows, Linux (all built in CI).
-- Packages: http, shared_preferences (third-party); material_ui, flutter_localizations, intl (Flutter team).
+- Packages: http, shared_preferences, url_launcher (only for the footer link); material_ui, flutter_localizations, intl.
 - State: ChangeNotifier with ListenableBuilder. Navigation: Navigator.
 - Languages in the demo: English, Spanish (gen-l10n).
 - Demo data: dummyjson.com. Environments through --dart-define=ENV and API_BASE_URL.
@@ -23,6 +23,8 @@ Not for: Firebase, push notifications, maps or deep links (recipes only, see doc
 - paged_list: PagedListController and PagedListView with pull to refresh
 - tabs_headers: TabBar with pinned StickyHeader sections
 - ui_components: AppTextField, showConfirmSheet, showMessage, StateView
+- search: Debouncer and SearchScreen for type-ahead search
+- adaptive_shell: NavigationBar on phones, NavigationRail on wide screens
 - settings: SettingsStore for theme mode and language
 - localization: gen-l10n with plurals and dates
 - onboarding: OnboardingScreen and OnboardingStore

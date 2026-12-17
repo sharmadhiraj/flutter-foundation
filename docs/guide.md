@@ -16,6 +16,8 @@
 3. Add one `FeatureEntry` to `lib/features/catalog.dart`. Delete the catalog and `HomeScreen` when you build
    your own home.
 4. Add a smoke test next to the others.
+5. Building your own home screen? Delete `HomeScreen`, the catalog and `widgets/credit_footer.dart`. The footer is
+   the only user of `url_launcher`, so remove that package too.
 
 ## Environments
 

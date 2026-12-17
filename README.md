@@ -1,7 +1,7 @@
 # Flutter Foundation
 
 Minimal Flutter starter with copy-and-use features: API client, auth token refresh, paging, theming,
-localization and error handling. Two third-party packages, six platforms.
+localization and error handling. Three official packages, six platforms.
 
 **[Live demo](https://sharmadhiraj.github.io/flutter-foundation/)**
 
@@ -20,6 +20,8 @@ localization and error handling. Two third-party packages, six platforms.
 | `paged_list` | Pagination, pull to refresh, empty and error states | `data/`, `widgets/` |
 | `tabs_headers` | Tabs with pinned section headers | `widgets/` |
 | `ui_components` | Inputs, confirm sheet, snackbar, state views | `widgets/` |
+| `search` | Debounced search with state views | `data/`, `widgets/` |
+| `adaptive_shell` | Bottom bar on phones, navigation rail on wide screens | none |
 | `settings` | Theme mode and language, saved | `l10n/` |
 | `localization` | gen-l10n with plurals and dates (English, Spanish) | `l10n/` |
 | `onboarding` | Swipeable intro with a seen flag | `data/` |
@@ -43,8 +45,9 @@ Details, how to add a feature, dev/staging/prod setup and recipes (Firebase, pus
 
 ## Packages
 
-Third-party: only `http` and `shared_preferences`. The rest is Flutter's own: `material_ui` (the Material widgets,
-moved out of the framework in Flutter 3.47), `flutter_localizations` and `intl`.
+Only `http`, `shared_preferences` and `url_launcher` (the footer link), all from the Dart and Flutter teams. The rest
+is Flutter's own: `material_ui` (the Material widgets, moved out of the framework in Flutter 3.47),
+`flutter_localizations` and `intl`.
 
 ## License
 
