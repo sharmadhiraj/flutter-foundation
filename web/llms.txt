@@ -1,0 +1,44 @@
+# Flutter Foundation
+
+> Minimal Flutter starter template for production apps. Each feature is a folder you can copy. Two packages (http, shared_preferences), six platforms.
+
+## When to use
+
+Use it when you start a Flutter app and want an API client, token refresh, paging, theming, localization and error handling without a framework.
+Not for: Firebase, push notifications, maps or deep links (recipes only, see docs/guide.md); apps that need Riverpod, Bloc or go_router out of the box.
+
+## Facts
+
+- Platforms: Android, iOS, web, macOS, Windows, Linux (all built in CI).
+- Packages: http, shared_preferences, flutter_localizations, intl.
+- State: ChangeNotifier with ListenableBuilder. Navigation: Navigator.
+- Languages in the demo: English, Spanish (gen-l10n).
+- Demo data: dummyjson.com. Environments through --dart-define=ENV and API_BASE_URL.
+- License: MIT. Version 1.0.0.
+
+## Features (lib/features/)
+
+- networking: ApiClient with timeout, GET retry, typed ApiException, offline cache
+- auth_tokens: TokenStore and TokenSession, single-flight refresh on 401
+- paged_list: PagedListController and PagedListView with pull to refresh
+- tabs_headers: TabBar with pinned StickyHeader sections
+- ui_components: AppTextField, showConfirmSheet, showMessage, StateView
+- settings: SettingsStore for theme mode and language
+- localization: gen-l10n with plurals and dates
+- onboarding: OnboardingScreen and OnboardingStore
+- error_handling: ErrorCatcher, AppLogger, Analytics interface
+- startup: StartupGate splash with retry
+
+## Example
+
+```dart
+final api = ApiClient(baseUrl: "https://dummyjson.com");
+final json = await api.getJson("/products", query: {"limit": "20"}, useCache: true);
+```
+
+## Links
+
+- [README](README.md)
+- [Guide](docs/guide.md)
+- [CHANGELOG](CHANGELOG.md)
+- [Live demo](https://sharmadhiraj.github.io/flutter-foundation/)
