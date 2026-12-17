@@ -1,0 +1,17 @@
+{
+  "@@locale": "en",
+  "appTitle": "Flutter Foundation",
+  "settingsTitle": "Settings",
+  "themeSection": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "languageSection": "Language",
+  "languageSystem": "System default",
+  "localizationGreeting": "Hello, {name}!",
+  "@localizationGreeting": {"placeholders": {"name": {"type": "String"}}},
+  "localizationItems": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
+  "@localizationItems": {"placeholders": {"count": {"type": "int"}}},
+  "localizationToday": "Today is {date}",
+  "@localizationToday": {"placeholders": {"date": {"type": "DateTime", "format": "yMMMMEEEEd"}}}
+}

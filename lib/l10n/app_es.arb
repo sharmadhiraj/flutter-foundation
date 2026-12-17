@@ -1,0 +1,14 @@
+{
+  "@@locale": "es",
+  "appTitle": "Flutter Foundation",
+  "settingsTitle": "Ajustes",
+  "themeSection": "Tema",
+  "themeSystem": "Sistema",
+  "themeLight": "Claro",
+  "themeDark": "Oscuro",
+  "languageSection": "Idioma",
+  "languageSystem": "Predeterminado del sistema",
+  "localizationGreeting": "¡Hola, {name}!",
+  "localizationItems": "{count, plural, =0{Sin elementos} =1{1 elemento} other{{count} elementos}}",
+  "localizationToday": "Hoy es {date}"
+}

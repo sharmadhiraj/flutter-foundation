@@ -1,30 +1,17 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
+
+import 'app.dart';
+import 'app_services.dart';
+import 'features/error_handling/error_catcher.dart';
+import 'features/startup/startup_gate.dart';
 
 void main() {
-  runApp(const FlutterFoundationApp());
-}
-
-class FlutterFoundationApp extends StatelessWidget {
-  const FlutterFoundationApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: "Flutter Foundation",
-      theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.teal)),
-      home: const HomeScreen(),
-    );
-  }
-}
-
-class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text("Flutter Foundation")),
-      body: Container(),
-    );
-  }
+  WidgetsFlutterBinding.ensureInitialized();
+  ErrorCatcher.install();
+  runApp(
+    StartupGate<AppServices>(
+      load: AppServices.create,
+      builder: (services) => App(services: services),
+    ),
+  );
 }
