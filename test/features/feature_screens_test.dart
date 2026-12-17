@@ -83,7 +83,9 @@ void main() {
     addTearDown(tester.view.reset);
     await tester.pumpWidget(App(services: _services()));
     await tester.pumpAndSettle();
-    final double footerBottom = tester.getBottomLeft(find.text("Source on GitHub")).dy;
+    final double footerBottom = tester
+        .getBottomLeft(find.text("Source on GitHub"))
+        .dy;
     expect(footerBottom, greaterThan(3000 - 80));
   });
 }
