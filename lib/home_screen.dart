@@ -4,6 +4,7 @@ import 'app_services.dart';
 import 'features/catalog.dart';
 import 'features/feature_entry.dart';
 import 'widgets/centered_content.dart';
+import 'widgets/credit_footer.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({required this.services, super.key});
@@ -25,7 +26,7 @@ class HomeScreen extends StatelessWidget {
               ),
             ),
             for (final entry in featureCatalog) _buildTile(context, entry),
-            _buildCredit(context),
+            const CreditFooter(),
           ],
         ),
       ),
@@ -46,17 +47,6 @@ class HomeScreen extends StatelessWidget {
           context,
           MaterialPageRoute<void>(builder: (_) => entry.builder(services)),
         ),
-      ),
-    );
-  }
-
-  Widget _buildCredit(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.all(24),
-      child: Text(
-        "Made by Dhiraj Sharma",
-        textAlign: TextAlign.center,
-        style: Theme.of(context).textTheme.bodySmall,
       ),
     );
   }
