@@ -49,6 +49,21 @@ so the feature stays a single folder.
 | Navigation with many routes | `go_router` | Flutter's own docs recommend it for larger apps. |
 | Riverpod | `flutter_riverpod` | Replace each `ChangeNotifier` store with a `Notifier`. |
 
+## Icon, splash and favicon
+
+`app_icon.png` (white glyph on transparent, 1024 px) is the source. Everything below is generated from it on a teal
+(`#009688`) background; replace the files to rebrand:
+
+| Platform | Files |
+|---|---|
+| Android | `android/app/src/main/res/mipmap-*` (adaptive icon), `drawable*/launch_background.xml` |
+| iOS | `ios/Runner/Assets.xcassets/AppIcon.appiconset`, `LaunchImage.imageset` |
+| Web | `web/favicon.png`, `web/icons/*`, splash block in `web/index.html` |
+| macOS | `macos/Runner/Assets.xcassets/AppIcon.appiconset` |
+| Windows | `windows/runner/resources/app_icon.ico` |
+
+The theme seed color is in `lib/app_theme.dart`; change it together with the icon color.
+
 ## Platforms
 
 Android, iOS, web, macOS, Windows and Linux. CI builds all six. Linux needs `clang cmake ninja-build
