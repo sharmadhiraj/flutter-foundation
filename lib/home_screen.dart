@@ -16,17 +16,26 @@ class HomeScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text("Flutter Foundation")),
       body: CenteredContent(
-        child: ListView(
-          padding: const EdgeInsets.symmetric(vertical: 8),
-          children: [
-            const Padding(
-              padding: EdgeInsets.fromLTRB(16, 8, 16, 8),
-              child: Text(
-                "Pick a feature to see it working. Each one is a folder you can copy.",
+        child: CustomScrollView(
+          slivers: [
+            SliverList.list(
+              children: [
+                const Padding(
+                  padding: EdgeInsets.fromLTRB(16, 16, 16, 8),
+                  child: Text(
+                    "Pick a feature to see it working. Each one is a folder you can copy.",
+                  ),
+                ),
+                for (final entry in featureCatalog) _buildTile(context, entry),
+              ],
+            ),
+            const SliverFillRemaining(
+              hasScrollBody: false,
+              child: Align(
+                alignment: Alignment.bottomCenter,
+                child: CreditFooter(),
               ),
             ),
-            for (final entry in featureCatalog) _buildTile(context, entry),
-            const CreditFooter(),
           ],
         ),
       ),

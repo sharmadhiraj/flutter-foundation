@@ -76,4 +76,14 @@ void main() {
       ThemeMode.dark,
     );
   });
+
+  testWidgets("the footer sits at the bottom of a tall window", (tester) async {
+    tester.view.physicalSize = const Size(800, 3000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(App(services: _services()));
+    await tester.pumpAndSettle();
+    final footerBottom = tester.getBottomLeft(find.text("Source on GitHub")).dy;
+    expect(footerBottom, greaterThan(3000 - 80));
+  });
 }
