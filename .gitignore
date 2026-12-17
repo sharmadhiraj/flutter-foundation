@@ -46,3 +46,4 @@ app.*.map.json
 
 .DS_Store
 plan.md
+.generate_app_assets_cache.json
