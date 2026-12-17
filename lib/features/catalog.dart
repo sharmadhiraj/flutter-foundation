@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'adaptive_shell/adaptive_shell_screen.dart';
 import 'auth_tokens/auth_tokens_screen.dart';
 import 'error_handling/error_handling_screen.dart';
 import 'feature_entry.dart';
@@ -7,6 +8,7 @@ import 'localization/localization_screen.dart';
 import 'networking/networking_screen.dart';
 import 'onboarding/onboarding_demo_screen.dart';
 import 'paged_list/paged_list_screen.dart';
+import 'search/search_screen.dart';
 import 'settings/settings_screen.dart';
 import 'tabs_headers/tabs_headers_screen.dart';
 import 'ui_components/ui_components_screen.dart';
@@ -42,6 +44,18 @@ final List<FeatureEntry> featureCatalog = [
     description: "Inputs, confirm sheet, snackbar, loading, empty, error",
     icon: Icons.widgets_outlined,
     builder: (_) => const UiComponentsScreen(),
+  ),
+  FeatureEntry(
+    title: "Search",
+    description: "Debounced search that waits until you stop typing",
+    icon: Icons.search,
+    builder: (s) => SearchScreen(api: s.api),
+  ),
+  FeatureEntry(
+    title: "Adaptive shell",
+    description: "Bottom bar on phones, navigation rail on wide screens",
+    icon: Icons.devices_outlined,
+    builder: (_) => const AdaptiveShellScreen(),
   ),
   FeatureEntry(
     title: "Settings",
