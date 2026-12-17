@@ -1,7 +1,7 @@
 # Flutter Foundation
 
 Minimal Flutter starter with copy-and-use features: API client, auth token refresh, paging, theming,
-localization and error handling. Two packages, six platforms.
+localization and error handling. Two third-party packages, six platforms.
 
 **[Live demo](https://sharmadhiraj.github.io/flutter-foundation/)**
 
@@ -43,7 +43,8 @@ Details, how to add a feature, dev/staging/prod setup and recipes (Firebase, pus
 
 ## Packages
 
-Only `http` and `shared_preferences`, plus Flutter's own localization. Everything else is plain Flutter.
+Third-party: only `http` and `shared_preferences`. The rest is Flutter's own: `material_ui` (the Material widgets,
+moved out of the framework in Flutter 3.47), `flutter_localizations` and `intl`.
 
 ## License
 

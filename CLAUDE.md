@@ -1,6 +1,6 @@
 # Flutter Foundation
 
-Minimal Flutter starter: copy-and-use feature folders, two packages (http, shared_preferences).
+Minimal Flutter starter: copy-and-use feature folders, two third-party packages (http, shared_preferences).
 
 ## Commands
 

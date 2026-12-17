@@ -1,5 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'app_services.dart';
 import 'app_theme.dart';
@@ -23,11 +22,9 @@ class App extends StatelessWidget {
         themeMode: services.settings.themeMode,
         locale: services.settings.locale,
         supportedLocales: AppLocalizations.supportedLocales,
-        localizationsDelegates: const [
+        localizationsDelegates: [
           AppLocalizations.delegate,
-          GlobalMaterialLocalizations.delegate,
-          GlobalWidgetsLocalizations.delegate,
-          GlobalCupertinoLocalizations.delegate,
+          ...GlobalMaterialLocalizations.delegates,
         ],
         home: HomeScreen(services: services),
       ),

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CenteredContent extends StatelessWidget {
   const CenteredContent({required this.child, this.maxWidth = 720, super.key});
