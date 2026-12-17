@@ -1,63 +1,55 @@
 # Flutter Foundation
 
-A minimal, structured Flutter base for production apps, continuously improved.
+Minimal Flutter starter with copy-and-use features: API client, auth token refresh, paging, theming,
+localization and error handling. Two packages, six platforms.
 
-## *Work in progress — usage instructions coming soon.*
+**[Live demo](https://sharmadhiraj.github.io/flutter-foundation/)**
 
-## Purpose
+## Use it
 
-This repo provides Flutter developers with a minimal, structured, production-ready foundation that
-is easy to use, extend, and adapt, letting you focus on building features quickly while keeping code
-clean and maintainable.
+- **As a template:** click "Use this template" on GitHub, then delete the feature folders you do not need.
+- **One feature only:** copy `lib/features/<name>/`. It imports only `lib/data/` and `lib/widgets/` (see the table).
+- **Run it:** `flutter run`. Demo data comes from [dummyjson.com](https://dummyjson.com).
 
-## Principles
+## Features
 
-- Minimal and simple, with minimal external packages/plugins
-- Feature-first, clear separation of concerns, no overengineering
-- No generated code or heavy jargon
-- Iterative feature implementation, easy to adapt
-- Small, descriptive classes and functions
-- Minimal state and redundancy
-- Keep dependencies up to date
-- Continuously improved
+| Folder | What you get | Needs |
+|---|---|---|
+| `networking` | `ApiClient`: timeout, retry, typed errors, offline cache | `data/` |
+| `auth_tokens` | Token storage, single-flight refresh on 401 | `data/` |
+| `paged_list` | Pagination, pull to refresh, empty and error states | `data/`, `widgets/` |
+| `tabs_headers` | Tabs with pinned section headers | `widgets/` |
+| `ui_components` | Inputs, confirm sheet, snackbar, state views | `widgets/` |
+| `settings` | Theme mode and language, saved | `l10n/` |
+| `localization` | gen-l10n with plurals and dates (English, Spanish) | `l10n/` |
+| `onboarding` | Swipeable intro with a seen flag | `data/` |
+| `error_handling` | Global error catcher, logger, analytics interface | none |
+| `startup` | Splash while the app loads, with retry | none |
 
-## Features / To Be Implemented
+To remove a feature, delete its folder and its line in `lib/features/catalog.dart`.
 
-- [ ] Feature-first modular structure
-- [ ] State management setup (Riverpod)
-- [ ] API client & network layer
-- [ ] Basic UI components (labels, inputs, dialogs, sheets)
-- [ ] Splash screen
-- [ ] Tabs & sticky headers
-- [ ] Utility and extension functions
-- [ ] Pagination & caching
-- [ ] Refresh token & storage management
-- [ ] App configuration management (dev/staging/prod)
-- [ ] Dependency injection (lightweight, optional)
-- [ ] Localization / multi-language support
-- [ ] Firebase setup (Crashlytics, Analytics)
-- [ ] Push notifications
-- [ ] Deeplink handling
-- [ ] Maps & location services
-- [ ] Analytics events tracking
-- [ ] Network retry & offline support
-- [ ] Error handling & logging (global catcher, user-friendly messages)
-- [ ] Onboarding / tutorial screens
-- [ ] Theming / Dark mode support
-- [ ] Accessibility considerations (font scaling, screen reader labels)
-- [ ] Automated tests (unit & widget)
-- [ ] CI/CD workflow
-- [ ] App versioning & upgrade prompts
-- [ ] Environment-based logging / debugging tools
+## Layout
 
-## Feedback
+```
+lib/
+  main.dart      start here
+  data/          ApiClient, KeyValueStore
+  widgets/       shared UI
+  features/      one folder per feature
+```
 
-This project is a work in progress. Feedback, suggestions are always welcome!
+Details, how to add a feature, dev/staging/prod setup and recipes (Firebase, push, maps, deep links):
+[docs/guide.md](docs/guide.md).
 
-## About the Author
+## Packages
 
-I’m a Flutter developer by profession, passionate about building clean and scalable apps. I also
-enjoy exploring other stacks, Flutter plugins/packages, Chrome extensions, automation tools, and
-scripts.
+Only `http` and `shared_preferences`, plus Flutter's own localization. Everything else is plain Flutter.
 
-Connect with me: [LinkedIn](https://www.linkedin.com/in/dhiraj-sharma-84b7ba138/)
+## License
+
+[MIT](LICENSE)
+
+---
+
+Built by Dhiraj Sharma, a mobile developer who has worked with Flutter since its early days and is now exploring AI for development. Let's connect on
+[LinkedIn](https://www.linkedin.com/in/dhiraj-sharma-84b7ba138/).
